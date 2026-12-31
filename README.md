@@ -1,10 +1,17 @@
-# Skyble brand assets
+# Cryndal brand assets
 
-Colours, logo and icon rules for every Skyble app.
+Brand rules, colours, logos and current app icons for **Cryndal Software**.
 
-- Rules: [BRAND.md](BRAND.md)
-- Logo: [logo.svg](logo.svg)
+- **Guidelines:** [BRAND.md](BRAND.md)
+- **Trademark policy:** [TRADEMARK.md](TRADEMARK.md)
+- **Brand asset licence:** [LICENSE](LICENSE)
+- **Master logo:** [logo/logo.png](logo/logo.png)
+- **App icons:** [icons/](icons/)
+- **Website:** https://cryndal.xyz
+- **GitHub:** https://github.com/cryndal-software
 
-Preview: https://github.com/skyble-software/brand/blob/main/logo.svg
+Last synced with the website and app repos: **31 December 2026**.
 
-Every app chat should read `BRAND.md` before changing an icon, colour or app name.
+Every Cryndal app, website change or assistant chat should read `BRAND.md` before changing an app name, icon, colour, screenshot or banner.
+
+Copyright © 2026 Cryndal Software. All rights reserved. Brand assets are proprietary; code licences in app repos do not cover them.

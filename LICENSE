@@ -1,0 +1,33 @@
+Cryndal Brand Assets Licence
+
+Copyright © 2026 Cryndal Software. All rights reserved.
+
+This licence covers the brand assets in this repository: the Cryndal name and
+wordmark, logos, app icons, colours, guidelines, screenshots, banners, artwork
+and any other files in the brand repository. These assets are proprietary and
+are not open source.
+
+No licence or right is granted to copy, modify, merge, publish, distribute,
+sublicense or sell these brand assets, or to use them as your own product
+identity, except as follows:
+
+1. You may view and use these files for reference and to contribute to Cryndal
+   Software projects.
+2. You may use the names and unmodified icons for accurate, nominative
+   references such as reviews, tutorials or app listings that link to the
+   official download, without implying endorsement.
+3. Unmodified official builds may retain the Cryndal name and icons when shared
+   as-is, provided the code licence and NOTICE files remain intact and the
+   build is not presented as modified or as a separate product.
+4. A fork or modified build must replace the name, icon, artwork and
+   application ID as described in TRADEMARK.md.
+
+The source code of Cryndal apps is licensed separately under the licence in
+each app repository (MPL-2.0, GPL-3.0-or-later or MIT). Those licences do not
+cover the brand assets in this repository. In case of conflict, TRADEMARK.md
+controls use of the Cryndal marks.
+
+The assets are provided "as is", without warranty of any kind.
+
+Contact: contact.cryndal@gmail.com
+Website: https://cryndal.xyz

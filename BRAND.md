@@ -1,55 +1,126 @@
-# Skyble brand
+# Cryndal brand guidelines
 
-Rules and assets for every Skyble app. Read this before changing an app icon, name or colour.
+Last updated: 31 December 2026
+Owner: **Cryndal Software**
+Website: https://cryndal.xyz
+Contact: contact.cryndal@gmail.com
 
-## Name
+Read this before changing an app name, icon, colour, screenshot, README banner, or web page.
 
-- Brand: **Skyble**
-- Developer / publisher: **Skyble Software**
-- Apps: `Skyble Browser`, `Skyble Tube`, `Skyble Files`, `Skyble Notes`, `Skyble Keyboard`
-- Never: `Skyble Software Browser`, `SkybleApp`, `Skyble1`, `Skyble Official`
-- No legal suffix (Ltd, Inc, LLC) until a company is actually registered.
+## 1. Brand and names
 
-## Colours
+- Brand and wordmark: **Cryndal**
+- Developer and publisher: **Cryndal Software**
+- Website: `cryndal.xyz`
+- GitHub: `github.com/cryndal-software`
+- Based in Bangladesh
+- Apps: **Cryndal Browser**, **Cryndal Tube**, **Cryndal Files**, **Cryndal PDF**, **Cryndal Code**, **Cryndal Chat**, **ButtonX**
+
+Rules:
+
+- Write app names exactly as listed. Use `Cryndal Browser`, not `CryndalBrowser` or `Browser by Cryndal` in user-facing text.
+- Never use `CryndalApp`, `Cryndal1`, `Cryndal Official`, or `Cryndal Software Browser`.
+- Do not add a legal suffix (Ltd, Inc, LLC) until a company is actually registered.
+- **Skyble is retired.** Do not use it in new UI, icons, docs, release names, or marketing. Legacy technical names kept only for update compatibility: Maven namespace `com.skyble.tube` in Cryndal Tube and old release filenames. They are not branding.
+
+## 2. App names, IDs and icon files
+
+| App | Application ID | Repo | Code licence | Icon file |
+| --- | --- | --- | --- | --- |
+| Cryndal Browser | `com.cryndal.browser` | `cryndal-browser` | MPL-2.0 | `icons/browser.png` (512×512) |
+| Cryndal Tube | `com.cryndal.tube` | `cryndal-tube` | GPL-3.0-or-later | `icons/tube.png` (192×192) |
+| Cryndal Files | `com.cryndal.files` | `cryndal-files` | MPL-2.0 | `icons/files.png` (512×512) |
+| Cryndal PDF | `com.cryndal.pdf` | `cryndal-pdf` | MPL-2.0 | `icons/pdf.png` (512×512) |
+| Cryndal Code | `dev.cryndal.code` | `Cryndal-Code` | MIT | `icons/code.png` (1024×1024) |
+| Cryndal Chat | `com.cryndal.chat` | `Cryndal-Chat` | No licence file yet | `icons/chat.png` (512×512) |
+| ButtonX | `com.cryndal.buttonx` | `ButtonX` | No licence file yet | `icons/buttonx.png` (192×192) |
+
+Package and application IDs are permanent. Changing one breaks updates for installed users. Signing keys live outside this repo and are never changed.
+
+## 3. Logo
+
+- Master logo: `logo/logo.png` (512×512 PNG, blue orbit mark on transparent background).
+- Small and web exports: `logo/logo-96.png`, `logo/icon-512.png`, `logo/apple-touch-icon.png`, `logo/og.png` (1200×630).
+- The old flat S-mark `logo.svg` is retired and removed. Do not use it.
+- Clear space around the mark: at least 25% of the mark height on every side.
+- Minimum size: 24 px tall on screen, 8 mm in print.
+- Use on the ink background `#0B1020` or on a plain light background. Do not place it on busy photos.
+- Do not stretch, rotate, outline, add shadows or glow, or change its colours. The PNG files are the source of truth; do not recreate the gradient by hand.
+
+## 4. Colours
+
+Website tokens (dark theme, from `cryndal.xyz/assets/style.css`):
 
 | Token | Hex | Use |
 | --- | --- | --- |
-| Ink | `#0B1020` | Background, icon background |
-| Card | `#141B30` | Surfaces |
-| Line | `#24304D` | Borders |
+| Ink | `#0B1020` | Page background, icon background |
+| Ink 2 | `#0E1428` | Alternate background |
+| Panel | `#111A2E` | Cards |
+| Panel 2 | `#16203A` | Raised surfaces, hover |
+| Line | `#22304D` | Borders |
 | Text | `#E8ECF6` | Body text |
 | Muted | `#93A3C4` | Secondary text |
-| Blue | `#4F8CFF` | Browser accent, primary |
+| Blue | `#4F8CFF` | Primary accent |
 | Cyan | `#22D3EE` | Gradient end |
-| Red | `#F0564A` | Tube accent |
-| Amber | `#F5A524` | Files accent |
-| Green | `#3DD68C` | Notes accent |
-| Violet | `#A78BFA` | Keyboard accent |
+| Gradient | `135deg, #4F8CFF → #22D3EE` | Brand accent |
 
-Logo gradient: `#4F8CFF` to `#22D3EE`, 135 degrees.
+Light theme tokens: Ink `#F4F6FB`, Panel `#FFFFFF`, Panel 2 `#EEF2F9`, Line `#CFD8E6`, Text `#101828`, Muted `#475569`, Blue `#1F4FD8`, Cyan `#0E7490`.
 
-## Icon
+UI shape: radius 16 px for cards, 10 px for small controls. Font stack: system UI (`system-ui`, `-apple-system`, `Segoe UI`, `Roboto`, `Noto Sans Bengali`, sans-serif).
 
-- Adaptive icon, 108dp canvas, safe zone 66dp centred.
-- Background: solid `#0B1020`.
-- Foreground: the S mark, accent colour of that app.
-- Same shape in every app. Only the accent colour changes.
-- Launcher label: app name without the brand, e.g. "Browser" under the icon is fine if the full name does not fit, but the label string in `strings.xml` stays `Skyble Browser`.
+App icons are fixed artwork with their own richer palettes. Do not recolour them or apply the website gradient to them. General colour cues only:
 
-## Writing
+- Browser: blue
+- Tube: red and black
+- Files: blue and cyan on dark navy
+- PDF: navy with cyan glow
+- Code: dark navy with cyan
+- Chat: teal on dark navy
+- ButtonX: green and dark grey
 
-- Sentence case. "Fast, small, free" not "FAST, SMALL, FREE".
-- No exclamation marks. No "revolutionary", "seamless", "powerful", "next-gen".
+The old Skyble flat accent colours are retired. The files in `icons/` are authoritative.
+
+## 5. Icon rules
+
+- Use the exact PNG from `icons/` for README, website, release notes, and app listings.
+- Do not edit, crop, add text to, or re-export a launcher icon without updating this repo.
+- Adaptive icons: 108 dp canvas, 66 dp safe zone centred, background plus foreground layers.
+- Same icon shape in every release of an app; change only when there is a real redesign, and update `icons/` in the same change.
+- When a new app icon is approved, export a 512×512 PNG master and put it in `icons/`.
+- Launcher label follows the app name in `strings.xml`; short labels like `Browser` under the icon are fine only if the full name does not fit.
+
+## 6. Writing
+
+- Plain sentence case. No exclamation marks.
 - Say what the app does in the first line.
-- Bengali UI text is written normally, not transliterated.
+- Avoid hype words: revolutionary, seamless, powerful, next-gen, best ever.
+- English UI in English; Bengali UI in Bengali script, never transliterated.
+- Privacy claims must stay true: no analytics, no telemetry, no ads, no account. Do not claim this for an app that adds tracking.
+- Feature lists state the feature and what it does, not adjectives.
 
-## Things that never change
+## 7. Copyright, licences and trademarks
 
-- Package name (`com.…`). Changing it breaks updates for installed users.
-- Signing keys in `home/Keystores/skyble/`.
+- Brand assets in this repository: **Copyright © 2026 Cryndal Software. All rights reserved.** See `LICENSE`.
+- Names, logos, icons and application IDs: see `TRADEMARK.md`. The marks are not registered yet; do not use ®.
+- Code licences are separate and live in each app repo:
+
+| Repo | Code licence | Notes |
+| --- | --- | --- |
+| `cryndal-browser` | MPL-2.0 | Optional plugin GPL-3.0-or-later; bundled components credited in `NOTICE` |
+| `cryndal-tube` | GPL-3.0-or-later | Links NewPipeExtractor; see `NOTICE` |
+| `cryndal-files` | MPL-2.0 | |
+| `cryndal-pdf` | MPL-2.0 | |
+| `Cryndal-Code` | MIT | Copyright 2026 mistqkw and Cryndal Software |
+| `Cryndal-Chat` | No licence file | Default all rights reserved |
+| `ButtonX` | No licence file | Default all rights reserved |
+| `brand` | Proprietary brand licence | See `LICENSE` |
+
+Brand assets are **not** covered by any code licence. A fork that ships to users must rename the app, replace the icon and artwork, and change the application ID. Full terms are in `TRADEMARK.md`.
+
+## 8. Things that never change
+
+- Application IDs in the table above.
+- Signing keys in `home/Keystores/`.
 - `versionCode` always increases.
-
-## Files
-
-- `logo.svg` — master mark, 512x512.
-- `icons/` — per app exports once produced.
+- `NOTICE` and licence files stay with redistributed code.
+- Brand assets stay under the terms in `LICENSE` and `TRADEMARK.md`.
