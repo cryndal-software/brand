@@ -27,13 +27,15 @@ Rules:
 
 | App | Application ID | Repo | Code licence | Icon file |
 | --- | --- | --- | --- | --- |
-| Cryndal Browser | `com.cryndal.browser` | `cryndal-browser` | MPL-2.0 | `icons/browser.png` (512×512) |
-| Cryndal Tube | `com.cryndal.tube` | `cryndal-tube` | GPL-3.0-or-later | `icons/tube.png` (192×192) |
+| Cryndal Browser | `com.cryndal.browser` | `cryndal-browser` | MPL-2.0 | `icons/browser.png` (192×192) |
+| Cryndal Tube | `com.cryndal.tube` | `cryndal-tube` | GPL-3.0-or-later | `icons/tube.png` (512×512) |
 | Cryndal Files | `com.cryndal.files` | `cryndal-files` | MPL-2.0 | `icons/files.png` (512×512) |
 | Cryndal PDF | `com.cryndal.pdf` | `cryndal-pdf` | MPL-2.0 | `icons/pdf.png` (512×512) |
 | Cryndal Code | `dev.cryndal.code` | `Cryndal-Code` | MIT | `icons/code.png` (1024×1024) |
 | Cryndal Chat | `com.cryndal.chat` | `Cryndal-Chat` | No licence file yet | `icons/chat.png` (512×512) |
 | ButtonX | `com.cryndal.buttonx` | `ButtonX` | No licence file yet | `icons/buttonx.png` (192×192) |
+
+Icon sources (synced 31 December 2026): Browser from `cryndal-browser` `app/src/main/assets/icon.png`, Tube from `cryndal-tube` `app/src/main/res/drawable/cryndal_icon_prism.png`, Files from the current 3.0.0 app icon. The old Skyble-era and pre-3.0 icons are retired.
 
 Package and application IDs are permanent. Changing one breaks updates for installed users. Signing keys live outside this repo and are never changed.
 
