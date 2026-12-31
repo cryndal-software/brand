@@ -2,14 +2,27 @@ Cryndal Brand Assets Licence
 
 Copyright © 2026 Cryndal Software. All rights reserved.
 
-This licence covers the brand assets in this repository: the Cryndal name and
-wordmark, logos, app icons, colours, guidelines, screenshots, banners, artwork
-and any other files in the brand repository. These assets are proprietary and
-are not open source.
+## 1. Covered assets
 
-No licence or right is granted to copy, modify, merge, publish, distribute,
-sublicense or sell these brand assets, or to use them as your own product
-identity, except as follows:
+This licence covers the brand assets in this repository: the Cryndal name and
+wordmark, logos and logo exports, app icons, colours, guidelines, screenshots,
+banners, artwork and any other brand files in the brand repository. These assets
+are proprietary and are not open source.
+
+## 2. Ownership
+
+The brand assets are owned by Cryndal Software. This licence does not transfer
+ownership of any asset.
+
+## 3. Official Cryndal Software use
+
+Cryndal Software and its official repositories, website and officially
+distributed application builds may include, use, reproduce, modify and
+distribute their relevant brand assets. This authorisation is limited to
+official Cryndal Software projects and does not automatically extend to
+third-party forks or independently branded products.
+
+## 4. Permitted uses without prior permission
 
 1. You may view and use these files for reference and to contribute to Cryndal
    Software projects.
@@ -17,10 +30,35 @@ identity, except as follows:
    references such as reviews, tutorials or app listings that link to the
    official download, without implying endorsement.
 3. Unmodified official builds may retain the Cryndal name and icons when shared
-   as-is, provided the code licence and NOTICE files remain intact and the
-   build is not presented as modified or as a separate product.
-4. A fork or modified build must replace the name, icon, artwork and
-   application ID as described in TRADEMARK.md.
+   as-is, provided the source code licence and NOTICE files remain intact and
+   the build is not presented as modified or as a separate product.
+4. You may state truthfully that a project is based on a Cryndal app, as
+   described in TRADEMARK.md.
+
+## 5. Uses requiring permission
+
+Any use of the Cryndal name, logo, app icon or artwork as the identity of a
+third-party product, service, website, repository and store listing requires
+prior written permission. To request permission, email
+contact.cryndal@gmail.com with the subject "Brand permission request". Describe
+the asset, the intended use and where it will appear. Permission is not granted
+unless confirmed in writing; silence is not permission.
+
+## 6. Prohibited uses
+
+Without prior written permission, you may not copy, modify, publish,
+distribute, sublicense or sell these brand assets as your own product identity,
+use them as the icon or branding of a separate app or website, alter the marks,
+or suggest endorsement, partnership or official status.
+
+## 7. Forks and modified builds
+
+A fork or modified build must replace the name, icon, artwork and, where
+separate installation requires it, the application ID, as described in
+TRADEMARK.md. The fork remains subject to the source code licence of the code it
+uses.
+
+## 8. Source code licences are separate
 
 The source code of Cryndal apps is licensed separately under the licence in
 each app repository (MPL-2.0, GPL-3.0-or-later or MIT). Those licences do not
