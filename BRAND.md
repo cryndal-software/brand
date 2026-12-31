@@ -111,7 +111,7 @@ The old Skyble flat accent colours are retired. The files in `icons/` are author
 ## 8. Copyright, licences and trademarks
 
 - Brand assets in this repository: **Copyright © 2026 Cryndal Software. All rights reserved.** See `LICENSE`.
-- Names, logos, icons and application IDs: see `TRADEMARK.md`. The marks are not registered yet; do not use ®.
+- Names, logos, icons and application IDs: see `TRADEMARK.md` for registration status and symbol rules.
 - Source code licences are separate and live in each app repository:
 
 | Repository | Source code licence | Notes |

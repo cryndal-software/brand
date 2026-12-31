@@ -18,9 +18,17 @@ The following are trademarks and brand assets of Cryndal Software:
 - Android application IDs: `com.cryndal.browser`, `com.cryndal.tube`, `com.cryndal.files`, `com.cryndal.pdf`, `com.cryndal.chat`, `com.cryndal.buttonx`, `dev.cryndal.code`
 - Official GitHub organisation and repository names under `cryndal-software`
 
+Third-party fonts, libraries, images, trademarks and other components remain the property of their respective owners and are governed by their own licences and notices; they are not claimed as Cryndal brand assets.
+
 ## Registration status
 
-The Cryndal marks are **not registered trademarks yet**. The owner intends to register them. Until then, protection rests on copyright in the artwork, the code licences, and rules against passing off and unfair competition. Do not use the ® symbol. You may use ™ where a trademark notice is appropriate.
+The Cryndal marks are currently unregistered.
+Cryndal Software intends to apply for trademark
+registration in the future.
+
+The ™ symbol may be used to indicate a trademark
+claim. The ® symbol must not be used unless the
+relevant trademark is officially registered.
 
 ## A. Permitted uses without prior permission
 
